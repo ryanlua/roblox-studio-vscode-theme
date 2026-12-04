@@ -73,4 +73,4 @@ Roblox Studio uses the [Fira Mono](https://github.com/mozilla/Fira) font for its
 
 Copyright © 2026 Ryan Luu
 
-Licensed under the [MIT](LICENSE.md) license.
+Licensed under the [MIT](LICENSE) license.
