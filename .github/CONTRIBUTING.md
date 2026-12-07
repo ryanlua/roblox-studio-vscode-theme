@@ -1,6 +1,6 @@
 # Contributing Guidelines
 
-See [vsc-extension-quickstart.md](vsc-extension-quickstart.md) for more information on how to contribute to this project.
+See [vsc-extension-quickstart.md](https://github.com/ryanlua/roblox-studio-vscode-theme/blob/HEAD/vsc-extension-quickstart.md) for more information on how to contribute to this project.
 
 ## Testing Themes
 
