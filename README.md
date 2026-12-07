@@ -6,7 +6,7 @@
 [![Preview in vscode.dev](https://img.shields.io/badge/preview%20in-vscode.dev-blue)](https://vscode.dev/editor/theme/ryanluu.roblox-studio-vscode-theme)
 [![Discord](https://img.shields.io/discord/385151591524597761?label=roblox%20oss%20discord&color=00be9c)](https://discord.gg/Qm3JNyEc32)
 
-A VS Code theme based on Roblox Studio's next-generation UI, with light and dark mode plus extra script editor themes.
+A VS Code theme based on Roblox Studio's next-generation UI, with light and dark modes plus extra script editor themes.
 
 <picture>
 	<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ryanlua/roblox-studio-vscode-theme/refs/heads/main/images/dark-default.png">
