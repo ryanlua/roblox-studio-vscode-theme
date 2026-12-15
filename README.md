@@ -18,22 +18,22 @@ A VS Code theme based on Roblox Studio's next-generation UI, with light and dark
 
 <summary>All themes</summary>
 
-Roblox Studio Dark Default
+**Roblox Studio Dark Default**
 ![Roblox Studio Dark Default theme](https://raw.githubusercontent.com/ryanlua/roblox-studio-vscode-theme/refs/heads/main/images/dark-default.png)
 
-Roblox Studio Dark Extra 1
+**Roblox Studio Dark Extra 1**
 ![Roblox Studio Dark Extra 1 theme](https://raw.githubusercontent.com/ryanlua/roblox-studio-vscode-theme/refs/heads/main/images/dark-extra-1.png)
 
-Roblox Studio Dark Extra 2
+**Roblox Studio Dark Extra 2**
 ![Roblox Studio Dark Extra 2 theme](https://raw.githubusercontent.com/ryanlua/roblox-studio-vscode-theme/refs/heads/main/images/dark-extra-2.png)
 
-Roblox Studio Light Default
+**Roblox Studio Light Default**
 ![Roblox Studio Light Default theme](https://raw.githubusercontent.com/ryanlua/roblox-studio-vscode-theme/refs/heads/main/images/light-default.png)
 
-Roblox Studio Light Extra 1
+**Roblox Studio Light Extra 1**
 ![Roblox Studio Light Extra 1 theme](https://raw.githubusercontent.com/ryanlua/roblox-studio-vscode-theme/refs/heads/main/images/light-extra-1.png)
 
-Roblox Studio Light Extra 2
+**Roblox Studio Light Extra 2**
 ![Roblox Studio Light Extra 2 theme](https://raw.githubusercontent.com/ryanlua/roblox-studio-vscode-theme/refs/heads/main/images/light-extra-2.png)
 
 </details>
@@ -63,11 +63,11 @@ Roblox Studio uses the [Fira Mono](https://github.com/mozilla/Fira) font for its
 	* [GitHub](https://github.com/mozilla/Fira/tree/master/ttf)
 
 2. Add the following to your VS Code settings:
-```json
-{
-	"editor.fontFamily": "'Fira Mono', 'Courier New', monospace"
-}
-```
+	```json
+	{
+		"editor.fontFamily": "'Fira Mono', 'Courier New', monospace"
+	}
+	```
 
 ## License
 
