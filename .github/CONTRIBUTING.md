@@ -185,7 +185,7 @@ Last updated: 2026-05-07
 - [ ] [stylua-lua-function-call-2.lua.luau](https://github.com/ryanlua/roblox-studio-vscode-theme/blob/HEAD/tests/stylua-lua-function-call-2.lua.luau)
 - [x] [stylua-lua-function-call-3.lua.luau](https://github.com/ryanlua/roblox-studio-vscode-theme/blob/HEAD/tests/stylua-lua-function-call-3.lua.luau)
 - [ ] [stylua-lua-function-call-4.lua.luau](https://github.com/ryanlua/roblox-studio-vscode-theme/blob/HEAD/tests/stylua-lua-function-call-4.lua.luau)
-- [ ] [stylua-lua-function-call-5.lua.luau](https://github.com/ryanlua/roblox-studio-vscode-theme/blob/HEAD/tests/stylua-lua-function-call-5.luau)
+- [ ] [stylua-lua-function-call-5.lua.luau](https://github.com/ryanlua/roblox-studio-vscode-theme/blob/HEAD/tests/stylua-lua-function-call-5.lua.luau)
 - [x] [stylua-lua-function-call-6.lua.luau](https://github.com/ryanlua/roblox-studio-vscode-theme/blob/HEAD/tests/stylua-lua-function-call-6.lua.luau)
 - [x] [stylua-lua-function-call-7.lua.luau](https://github.com/ryanlua/roblox-studio-vscode-theme/blob/HEAD/tests/stylua-lua-function-call-7.lua.luau)
 - [x] [stylua-lua-function-call-8.lua.luau](https://github.com/ryanlua/roblox-studio-vscode-theme/blob/HEAD/tests/stylua-lua-function-call-8.lua.luau)
